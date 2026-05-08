@@ -25,7 +25,7 @@
 
 [![Ver Portfolio](https://img.shields.io/badge/silvanopuccini.dev-1B2A4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://silvanopuccini.dev)
 
-[![Preview](https://raw.githubusercontent.com/SilvanoPuccini/portfolio/main/docs/assets/SilvanoPuccini_FullStack.png)](https://silvanopuccini.dev)
+[![Preview](https://raw.githubusercontent.com/SilvanoPuccini/portfolio/main/src/assets/images/SilvanoPuccini_FullStack.png)](https://silvanopuccini.dev)
 
 Plataforma de producto completa construida con **Next.js 15 · TypeScript · Supabase · Tailwind CSS v4**.  
 Proyectos en producción, blog técnico con newsletter, panel admin autenticado y soporte completo **ES/EN**.  
