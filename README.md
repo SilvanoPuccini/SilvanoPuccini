@@ -1,281 +1,92 @@
- ![Image_Alt](https://github.com/SilvanoPuccini/SilvanoPuccini/blob/main/titulofinal.png)
+<img src="banner_final.jpg" width="100%" alt="Silvano Puccini, Full Stack Developer">
+
+## <img src="https://api.iconify.design/lucide/hand.svg?color=%23f59e0b" width="22" height="22" alt=""> ¡Hola! Soy Silvano Puccini
+
+Desarrollador Full Stack de Argentina. Me formé en la Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas y completé el Máster en Desarrollo Full Stack de ConquerBlocks.
+
+Antes de programar pasé más de 10 años en gestión comercial. Eso me ayuda a entender qué necesita el usuario y a traducirlo en funcionalidades concretas.
+
+Lo que más me gusta es unir esa experiencia con la programación para crear productos digitales centrados en las personas. Sigo aprendiendo sobre IA y la aplico en proyectos reales. Hoy desarrollo proyectos propios. Busco sumarme a un equipo como desarrollador Full Stack (React, Python y Django), en remoto y con foco en IA aplicada.
 
 ---
 
-# 👋 ¡Hola! Soy **Silvano Puccini**  
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%2358a6ff" width="20" height="20" alt=""> Portfolio
 
-💻 **Desarrollador Full Stack**  con formación en **Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI)**, donde curso actualmente el **3º año**, y el **Máster en Desarrollo Web Full Stack** en **ConquerBlocks**, *(Completado 2026 - Remoto)*.  
+### [silvanopuccini.dev](https://silvanopuccini.dev)
+Mi trabajo en un solo lugar: proyectos en línea y el blog técnico El Radar.<br>
+`Next.js` `TypeScript` `Supabase` `Tailwind CSS`
 
-✨ Mi enfoque combina **Frontend** y **Backend**, aplicando **buenas prácticas de programación**, principios **SOLID** y **metodologías ágiles** para crear soluciones **escalables, eficientes y centradas en el usuario**.  
+## <img src="https://api.iconify.design/lucide/star.svg?color=%23f59e0b" width="20" height="20" alt=""> Proyectos destacados
 
-💡 **Más de 10 años de experiencia en gestión comercial**, me permiten entender los problemas del usuario final y traducirlos en funcionalidades concretas. Estoy comprometido a aportar ese conocimiento y habilidades en entornos digitales, impulsando la satisfacción del cliente y el éxito empresarial, siempre con un enfoque en la innovación y el desarrollo.  
+### <img src="https://api.iconify.design/lucide/stethoscope.svg?color=%232dd4bf" width="18" height="18" alt=""> [PEDIACORE](https://estefipediatra.com)
+Una pediatra reserva, atiende y cobra desde un solo lugar.<br>
+`Django` `React` `TypeScript` `PostgreSQL`<br>
+<img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://estefipediatra.com)
 
-❤️ Lo que me caracteriza y me apasiona es **unir mi experiencia comercial con la programación** para crear **productos digitales centrados en las personas** con un impacto real.  
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%23fb923c" width="18" height="18" alt=""> [FerrelonStock](https://ferrelonstock.onrender.com)
+Ferretería online con catálogo, carrito, pagos y envíos.<br>
+`Django` `PostgreSQL` `Stripe` `Mercado Pago`<br>
+<img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://ferrelonstock.onrender.com) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/ferrelonstock)
 
-🧩 **Habilidades destacadas:**  
-- 🔍 Capacidad para integrar conocimientos técnicos con un enfoque en **resolución de problemas**.  
-- 🤝 Experiencia en **trabajo colaborativo remoto** y **control de versiones (Git/GitHub)**.  
-- 📖 Motivación constante por **aprender nuevas tecnologías** como IA y aplicarlas en **proyectos reales**.  
+### <img src="https://api.iconify.design/lucide/megaphone.svg?color=%23c084fc" width="18" height="18" alt=""> [My Marketing Agency](https://my-marketing-agency.vercel.app)
+La operación de una agencia sin planillas: calendario, aprobaciones y facturación.<br>
+`React` `TypeScript` `Supabase` `Stripe`<br>
+<img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://my-marketing-agency.vercel.app) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/my-marketing-agency)
 
-📍 Actualmente desarrollo **proyectos propios y académicos** que fortalecen mis habilidades como **Full Stack Developer**, con la meta de unirme a un equipo donde pueda aportar **soluciones digitales innovadoras**.
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%23a78bfa" width="20" height="20" alt=""> Otros proyectos
 
----
+| Proyecto | Qué hace | Enlaces |
+|---|---|---|
+| <img src="https://api.iconify.design/lucide/mountain.svg?color=%2334d399" width="16" height="16" alt=""> **Aktivar** | Actividades grupales en LATAM | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://aktivar.online) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/aktivar) |
+| <img src="https://api.iconify.design/lucide/hard-hat.svg?color=%23fbbf24" width="16" height="16" alt=""> **ContractStage** | Fondos de obra por etapas en Cardano | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://contractstage.vercel.app) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/contractstage) |
+| <img src="https://api.iconify.design/lucide/receipt.svg?color=%2360a5fa" width="16" height="16" alt=""> **FacturIA 2.0** | Comprobantes procesados con IA | <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/FacturIA-2.0) |
+| <img src="https://api.iconify.design/lucide/package.svg?color=%23f97316" width="16" height="16" alt=""> **FerreStock** | Control de inventario | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://ferrestock-accu.onrender.com) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/ferrestock) |
+| <img src="https://api.iconify.design/lucide/wallet.svg?color=%234ade80" width="16" height="16" alt=""> **PayTrack** | Seguimiento de pagos pendientes | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://payment-tracker-bot.vercel.app/login) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/payment-tracker-bot) |
+| <img src="https://api.iconify.design/lucide/book-open.svg?color=%23f472b6" width="16" height="16" alt=""> **MindCode Academy** | Plataforma de cursos | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://mindcode-academy.vercel.app) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/mindcode-academy) |
+| <img src="https://api.iconify.design/lucide/palette.svg?color=%23e879f9" width="16" height="16" alt=""> **Modern Art Gallery** | Sitio de galería de arte | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://silvanopuccini.github.io/modern-art-gallery/) · <img src="https://cdn.simpleicons.org/github/8b949e" width="14" height="14" alt=""> [Repositorio](https://github.com/SilvanoPuccini/modern-art-gallery) |
+| <img src="https://api.iconify.design/lucide/coins.svg?color=%23facc15" width="16" height="16" alt=""> **Staking Protocol** | Depósitos con reglas a la vista | <img src="https://api.iconify.design/lucide/external-link.svg?color=%233fb950" width="14" height="14" alt=""> [Ver en vivo](https://staking-app.vercel.app) |
 
-## 🌐 Portfolio — silvanopuccini.dev
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2314b8a6" width="20" height="20" alt=""> Stack
 
-[![Ver Portfolio](https://img.shields.io/badge/silvanopuccini.dev-1B2A4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://silvanopuccini.dev)
+| Área | Tecnologías |
+|---|---|
+| Backend | <img src="https://cdn.simpleicons.org/python" width="16" height="16" alt=""> Python &nbsp; <img src="https://cdn.simpleicons.org/django/44B78B" width="16" height="16" alt=""> Django &nbsp; <img src="https://cdn.simpleicons.org/nodedotjs" width="16" height="16" alt=""> Node.js &nbsp; <img src="https://cdn.simpleicons.org/openjdk/F89820" width="16" height="16" alt=""> Java &nbsp; <img src="https://cdn.simpleicons.org/go" width="16" height="16" alt=""> Go &nbsp; <img src="https://cdn.simpleicons.org/rust/E8734A" width="16" height="16" alt=""> Rust &nbsp; <img src="https://api.iconify.design/lucide/webhook.svg?color=%2314b8a6" width="16" height="16" alt=""> API REST |
+| Frontend | <img src="https://cdn.simpleicons.org/react" width="16" height="16" alt=""> React &nbsp; <img src="https://cdn.simpleicons.org/nextdotjs/8b949e" width="16" height="16" alt=""> Next.js &nbsp; <img src="https://cdn.simpleicons.org/typescript" width="16" height="16" alt=""> TypeScript &nbsp; <img src="https://cdn.simpleicons.org/angular/F0506E" width="16" height="16" alt=""> Angular &nbsp; <img src="https://cdn.simpleicons.org/vuedotjs" width="16" height="16" alt=""> Vue &nbsp; <img src="https://cdn.simpleicons.org/tailwindcss" width="16" height="16" alt=""> Tailwind CSS |
+| Datos | <img src="https://cdn.simpleicons.org/postgresql/699ECA" width="16" height="16" alt=""> PostgreSQL &nbsp; <img src="https://cdn.simpleicons.org/supabase" width="16" height="16" alt=""> Supabase &nbsp; <img src="https://cdn.simpleicons.org/redis" width="16" height="16" alt=""> Redis &nbsp; <img src="https://cdn.simpleicons.org/mongodb" width="16" height="16" alt=""> MongoDB |
+| IA | <img src="https://cdn.simpleicons.org/claude" width="16" height="16" alt=""> Claude Code &nbsp; <img src="https://api.iconify.design/lucide/terminal.svg?color=%2310a37f" width="16" height="16" alt=""> Codex &nbsp; <img src="https://cdn.simpleicons.org/googlegemini" width="16" height="16" alt=""> Gemini &nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/a78bfa" width="16" height="16" alt=""> MCP &nbsp; <img src="https://api.iconify.design/lucide/database-zap.svg?color=%23f59e0b" width="16" height="16" alt=""> RAG |
+| Infraestructura | <img src="https://cdn.simpleicons.org/docker" width="16" height="16" alt=""> Docker &nbsp; <img src="https://cdn.simpleicons.org/nginx" width="16" height="16" alt=""> Nginx &nbsp; <img src="https://cdn.simpleicons.org/vercel/8b949e" width="16" height="16" alt=""> Vercel &nbsp; <img src="https://cdn.simpleicons.org/digitalocean" width="16" height="16" alt=""> DigitalOcean &nbsp; <img src="https://api.iconify.design/lucide/server.svg?color=%2360a5fa" width="16" height="16" alt=""> VPS &nbsp; <img src="https://cdn.simpleicons.org/githubactions" width="16" height="16" alt=""> GitHub Actions |
 
-[![Preview](https://raw.githubusercontent.com/SilvanoPuccini/portfolio/main/src/assets/images/SilvanoPuccini_FullStack.png)](https://silvanopuccini.dev)
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358a6ff" width="20" height="20" alt=""> Formación
 
-Plataforma de producto completa construida con **Next.js 15 · TypeScript · Supabase · Tailwind CSS v4**.  
-Proyectos en producción, blog técnico con newsletter, panel admin autenticado y soporte completo **ES/EN**.  
-No es un portfolio estático — es un sistema desplegado con seguridad, rate limiting y arquitectura real.
+### <img src="https://api.iconify.design/lucide/school.svg?color=%2358a6ff" width="18" height="18" alt=""> Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI)
+**Universidad de la Defensa Nacional – Centro Regional Universitario de Córdoba, IUA (Argentina)** · Finalizando
 
-🔹 Qué incluye
+Programación y desarrollo de software, bases de datos, diseño de interfaces, sistemas operativos, seguridad, testing y calidad, y gestión de proyectos.
 
-* Portfolio público ES/EN con proyectos y decisiones técnicas visibles
-* Blog técnico **El Radar** en MDX con newsletter, categorías y paginación
-* Panel admin autenticado server-side con cookie HTTP-only
-* Rate limiting, CSP, HSTS y sanitización de inputs en producción
+### <img src="https://api.iconify.design/lucide/award.svg?color=%23f59e0b" width="18" height="18" alt=""> Máster en Desarrollo Full Stack
+**ConquerBlocks (España)** · Completado · [Verificar credencial](https://credsverse.com/credentials/288e309e-2bcd-49c7-86bb-bf20b894437a)
 
-🛠️ Tecnologías principales
+Python y Django, JavaScript y TypeScript, React, Angular, Vue, Node.js, Java, Rust, SQL, Git y despliegue de aplicaciones.
 
-* Next.js 15 (App Router) + TypeScript + Tailwind CSS v4
-* Supabase (PostgreSQL) + Resend + MDX
-* Vercel + Claude Code + Google Gemini AI
+### <img src="https://api.iconify.design/lucide/badge-check.svg?color=%233fb950" width="18" height="18" alt=""> Certificaciones
+[Ver el detalle de todos mis certificados en LinkedIn](https://www.linkedin.com/in/silvano-puccini/details/certifications/)
 
-📌 Portfolio v2 — reescritura completa desde stack académico a plataforma de producción real con autenticación, newsletter y arquitectura escalable.
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2358a6ff" width="20" height="20" alt=""> Actividad en GitHub
 
---- 
-
-# ⚡ Stack técnico
-
-### 💻 Frontend
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-
-
-### ⚙️ Backend
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![API REST](https://img.shields.io/badge/API_REST-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 🗄️ Bases de datos
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### 🤖 IA y automatización
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Agentes IA](https://img.shields.io/badge/Agentes_IA-7C3AED?style=for-the-badge&logo=openai&logoColor=white)
-![Skills](https://img.shields.io/badge/Skills-8B5CF6?style=for-the-badge&logo=lightning&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_Protocol-4F46E5?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini AI](https://img.shields.io/badge/Google_Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-### 🛠️ Herramientas
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-0F4C5C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![WSL](https://img.shields.io/badge/WSL-4B8BBE?style=for-the-badge&logo=linux&logoColor=white)
-![OpenCode](https://img.shields.io/badge/▯_OpenCode-000000?style=for-the-badge&logoColor=white)
-
-### 🚀 Deploy
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Digital Ocean](https://img.shields.io/badge/Digital_Ocean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 📋 Metodologías
-![SCRUM](https://img.shields.io/badge/SCRUM-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-![SOLID](https://img.shields.io/badge/Principios_SOLID-FF6F00?style=for-the-badge&logo=checkmarx&logoColor=white)
-![Clean Code](https://img.shields.io/badge/Clean_Code-239120?style=for-the-badge&logo=codereview&logoColor=white)
-![Testing](https://img.shields.io/badge/Testing_(pytest)-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
----
-
-
-## 📂 Proyectos destacados
-
-### 🏔️ Aktivar — Red Social de Actividades Grupales en LATAM
-
-[![Ver Repositorio](https://img.shields.io/badge/Ver%20Repositorio-GitHub-black?style=for-the-badge&logo=github)](https://github.com/SilvanoPuccini/aktivar)
-[![Demo](https://img.shields.io/badge/Ver%20Demo-aktivar.online-f0a500?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aktivar.online)
-[![Hackathon](https://img.shields.io/badge/Hackathon-CubePath%202026-7bda96?style=for-the-badge)](https://github.com/midudev/hackaton-cubepath-2026)
-
-<p align="left">
-  <img src="https://github.com/SilvanoPuccini/aktivar/blob/main/docs/Aktivar-login.png" width="710" alt="FerrelonStock">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SilvanoPuccini&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark" width="35%" alt="stats">
+  <img src="https://streak-stats.demolab.com?user=SilvanoPuccini&theme=github-dark-blue" width="37%" alt="racha">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SilvanoPuccini&theme=github_dark" width="25%" alt="most-commit-language">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SilvanoPuccini&theme=github_dark" width="65%" alt="profile-details">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SilvanoPuccini&theme=github_dark&utcOffset=-3" width="32%" alt="productive-time">
 </p>
 
-Plataforma para **organizar actividades grupales en LATAM** — trekking, kayak, festivales, trail running y más. Con **carpooling integrado** para que el grupo comparta el viaje y los costos. Participante de la **Hackathon CubePath 2026**.
-
-**🔹 Qué hace el proyecto**
-
-* Feed de actividades con **mapa interactivo** y geolocalización (PostGIS)
-* **Chat grupal en tiempo real** por actividad vía WebSocket
-* **Módulo de transporte** con conductor verificado, vehículo y split de costos automático
-* Registro e inscripción a actividades con cupos, lista de espera y notificaciones
-* Pagos con **Stripe Checkout** y **Stripe Connect** para organizadores
-* **Sistema de reviews** bidireccional post-evento
-* **SOS de emergencia** con geolocalización durante viajes
-* Deploy completo con Docker, Nginx y dominio propio
-
-**🛠️ Tecnologías principales**
-
-* **Django 5** + **Django REST Framework** + **Celery** + **Django Channels**
-* **React 19** + **TypeScript** + **Vite** + **Tailwind CSS**
-* **PostgreSQL 16** + **PostGIS** + **Redis 7**
-* **Stripe** + **WebSocket** + **Docker Compose** + **Nginx**
-* **CubePath** + **Dokploy** (deploy en VPS propio)
-* **GitHub Actions** (CI/CD: tests, lint, build, security audit)
-
-**📐 Arquitectura**
-
-* Monorepo con separación backend/frontend
-* 8 apps Django modulares: users, activities, transport, chat, payments, reviews, notifications, core
-* API REST versionada (`/api/v1/`) + WebSocket para chat en tiempo real
-* 78 archivos TypeScript en el frontend + 100+ tests con pytest-django
-* Security hardening: JWT, Argon2, HTTPS, HSTS, rate limiting, Sentry
-
-📌 *Proyecto fullstack completo desarrollado en el marco de la Hackathon CubePath 2026 y el Máster Full Stack de ConquerBlocks — deploy real en aktivar.online con VPS propio, dominio y CI/CD activo.*
-
-##
-
-### 🛒 FerrelonStock — E-commerce Profesional con Django 5
-
-[![Repo](https://img.shields.io/badge/Ver%20Repositorio-GitHub-black?style=for-the-badge&logo=github)](https://github.com/SilvanoPuccini/ferrelonstock)
-[![Demo](https://img.shields.io/badge/Ver%20Demo-Render-46E3B7?style=for-the-badge&logo=render)](https://ferrelonstock.onrender.com)
-
-<p align="left">
-  <img src="https://res.cloudinary.com/dukgz1lpn/image/upload/v1773847476/Inicio-Ferreter%C3%ADa-Corral%C3%B3n-03-18-2026_sl5jhd.png" width="700" alt="FerrelonStock">
-</p>
-
-E-commerce completo para una **ferretería y corralón online**, con carrito en tiempo real, pagos con Stripe y Mercado Pago, sistema de envíos con tracking, valoraciones de productos y panel de administración avanzado.
-
-**🔹 Qué hace el proyecto**
-- Catálogo de productos con **búsqueda fuzzy** y filtros por categoría/marca
-- Carrito interactivo sin recargas con **HTMX + Alpine.js**
-- Checkout con **Stripe** y **Mercado Pago** integrados
-- Sistema de envíos con **7 zonas, 4 transportistas y tracking en tiempo real**
-- Valoraciones con **estrellas clickeables** (1 review por usuario)
-- **Import/Export CSV** masivo y generación de **facturas PDF**
-- Deploy en producción con **Cloudinary** para imágenes persistentes
-
-**🛠️ Tecnologías principales**
-- **Django 5** + **PostgreSQL 16**
-- **Tailwind CSS** + **HTMX** + **Alpine.js**
-- **Stripe** + **Mercado Pago**
-- **Cloudinary** + **WhiteNoise** + **Gunicorn**
-- **django-allauth** + **django-import-export**
-- **pytest-django** (65 tests)
-
-**📐 Arquitectura**
-- 7 apps modulares: shop, cart, orders, payments, shipping, accounts, core
-- Carrito basado en sesión con actualización en tiempo real
-- Webhooks para tracking de envíos (Andreani, OCA)
-- Security hardening para producción (SSL, HSTS, cookies seguras)
-
-📌 *Proyecto académico (ConquerBlocks) evolucionado a nivel profesional — 7 apps, 14 modelos, 65 tests, deploy en Render.*
-
-##
-
-### 💰 FacturIA 2.0 — Sistema Inteligente de Gestión Financiera con IA
-
-[![Repo](https://img.shields.io/badge/Ver%20Repositorio-GitHub-black?style=for-the-badge&logo=github)](https://github.com/SilvanoPuccini/FacturIA-2.0)
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/SilvanoPuccini/SilvanoPuccini/main/facturia2.0.png" width="370" alt="FacturIA 2.0">
-</p>
-
-Sistema **end-to-end** para la **automatización del procesamiento contable**, que clasifica comprobantes financieros (PDF, imágenes y CSV) utilizando **Inteligencia Artificial** y genera **dashboards interactivos** en tiempo real.
-
-**🔹 Qué hace el proyecto**
-- Clasifica automáticamente **ingresos y egresos** con **Google Gemini Vision**
-- Extrae datos clave (monto, fecha, categoría, emisor)
-- Procesa comprobantes recibidos por **email (IMAP / Gmail API)**
-- Almacena la información en **base de datos SQL** con auditoría completa
-- Genera **reportes visuales y exportables** (Excel / PDF)
-
-**🛠️ Tecnologías principales**
-- **Python 3.10+**
-- **Streamlit** (Dashboard interactivo)
-- **Google Gemini AI**
-- **SQLAlchemy (ORM)**
-- **Plotly** (visualizaciones)
-- **SQLite / PostgreSQL**
-- **Gmail API / IMAP**
-
-**📐 Arquitectura**
-- Pipeline automatizado: Email → IA → Base de datos → Dashboard
-- Diseño modular, escalable y orientado a buenas prácticas
-- Manejo de rate-limit, validación de datos y control de errores
-
-📌 *Proyecto desarrollado como aplicación real, aplicando automatización, IA y análisis de datos para resolver un problema concreto de gestión financiera.*
-
 ---
 
-## 📚 Formación
-### 🎓 Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI) –Univ. de la Defensa Nacional-Centro regional universitario de Cba, IUA (Argentina)
-*(En curso, 3º año - Remoto)*
-- Fundamentos de programación, bases de datos, arquitectura de computadoras, redes, derecho informático y ética profesional.  
-- Desarrollo de software I y II, diseño de interfaces, sistemas operativos, gestión de proyectos, sistemas gestores de contenidos, seguridad, testing y calidad de software.
+## <img src="https://api.iconify.design/lucide/message-circle.svg?color=%2358a6ff" width="20" height="20" alt=""> Contacto
 
+¿Tenés un proyecto o una búsqueda abierta? Escribime.
 
-### 🎓 Máster en Desarrollo Web Full Stack – Conquer Blocks (España)
-  *(Completado 2026 - Remoto)* 
-- **Stack:** HTML, CSS, JavaScript, TypeScript, ReactJS, Angular, VueJS, SQL, Streamlit, Django, NodeJS, despliegue de aplicaciones, WordPress.  
-- **Habilidades:** Bases de la informática, Pseudocódigo, Linux, Python, Principios SOLID, Acceso a BBDD, Git y GitHub.  
-
-
----
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> <b>Github Stats</b>
-
-<a href="https://github.com/SilvanoPuccini">
-  <img src="https://github-readme-stats.vercel.app/api?username=SilvanoPuccini&include_all_commits=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" width="500"/>
-</a>
-<a href="https://github.com/SilvanoPuccini">
-  <img src="https://streak-stats.demolab.com?user=SilvanoPuccini&theme=blueberry" width="450"/>
-</a>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<table>
-  <tr>
- <a href="https://github.com/SilvanoPuccini">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SilvanoPuccini&theme=tokyonight&hide_border=true"  width="575" alt="Resumen"/>
-</a>
-<a href="https://github.com/SilvanoPuccini">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=SilvanoPuccini&layout=compact&langs_count=8&theme=tokyonight" width="420" alt="Lenguajes"/>
-</a>
-  </tr>
-</table>
-
----
-## 📫 Contacto
-[![Email](https://img.shields.io/badge/-DA4F33?style=for-the-badge&logo=gmail&logoColor=white)](mailto:silvano.jm.puccini@gmail.com)[![silvano.jm.puccini@gmail.com](https://img.shields.io/badge/silvano.jm.puccini@gmail.com-white?style=for-the-badge&logoColor=white&color=black)](mailto:silvano.jm.puccini@gmail.com)                     [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silvano-puccini?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)                   [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/925401070388256778)
----
-💡 *"La programación no es solo código, es la capacidad de transformar ideas en soluciones reales."*
-
-
+<img src="https://api.iconify.design/lucide/mail.svg?color=%23f0506e" width="16" height="16" alt=""> [hola@silvanopuccini.dev](mailto:hola@silvanopuccini.dev) &nbsp; <img src="https://api.iconify.design/lucide/linkedin.svg?color=%230a84d6" width="16" height="16" alt=""> [LinkedIn](https://www.linkedin.com/in/silvano-puccini) &nbsp; <img src="https://cdn.simpleicons.org/x/8b949e" width="16" height="16" alt=""> [X](https://x.com/silvanopuccini) &nbsp; <img src="https://cdn.simpleicons.org/discord/5865F2" width="16" height="16" alt=""> [Discord](https://discord.com/users/925401070388256778)
